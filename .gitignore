@@ -1,0 +1,12 @@
+# Build output
+atomc
+*.o
+*.out
+*.exe
+
+# macOS
+.DS_Store
+
+# Editor directories
+.vscode/
+.idea/
